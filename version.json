@@ -26,7 +26,7 @@
   "windows/direct": {
     "latest_version": "0.4.5",
     "min_version": "",
-    "update_url": "",
+    "update_url": "https://github.com/Infraniaga-Technology-Division/manajerku-pos-releases/releases/download/windows-v0.4.5/ManajerkuPOS-Setup.exe",
     "release_notes": ""
   }
 }
