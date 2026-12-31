@@ -1,6 +1,6 @@
 {
   "android/play": {
-    "latest_version": "0.4.5",
+    "latest_version": "0.4.6",
     "min_version": "",
     "update_url": "https://play.google.com/store/apps/details?id=com.manajerkupos",
     "release_notes": ""
@@ -24,9 +24,9 @@
     "release_notes": ""
   },
   "windows/direct": {
-    "latest_version": "0.4.5",
+    "latest_version": "0.4.6",
     "min_version": "",
-    "update_url": "https://github.com/Infraniaga-Technology-Division/manajerku-pos-releases/releases/download/windows-v0.4.5/ManajerkuPOS-Setup.exe",
+    "update_url": "https://github.com/Infraniaga-Technology-Division/manajerku-pos-releases/releases/download/windows-v0.4.6/ManajerkuPOS-Setup.exe",
     "release_notes": ""
   }
 }
